@@ -1,5 +1,3 @@
-# iTerm2 配置
-
 安装以下：
 
 - [Oh My Zsh](http://ohmyz.sh/)
