@@ -1,0 +1,6 @@
+- [Shadowsocks](https://github.com/shadowsocks/ShadowsocksX-NG) 翻墙必备
+- [SourceTree](https://www.sourcetreeapp.com/) 管理Git仓库
+- [Sublime Text 2](http://www.sublimetext.com/2) 跨平台编辑器好使
+- [Evernote](https://evernote.com/intl/zh-cn/) 印象笔记不用说了
+- [Dropbox](https://www.dropbox.com/downloading?src=index) 文件随身携带
+- [Chrome](https://www.google.cn/chrome/browser/desktop/) Chrome Gooogle网络浏览器必备
