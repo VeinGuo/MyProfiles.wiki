@@ -122,7 +122,7 @@ source $ZSH/oh-my-zsh.sh
 
 alias hp="http_proxy=http://127.0.0.1:1087”
 gp=" --config http.proxy=127.0.0.1:1087”
-
+alias subl=\''/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl'\'
  ```
 
 - `iTerm2` 配色文件在`Repositories` `iTerm2_profiles` 文件夹中。
