@@ -13,7 +13,7 @@ brew install git
 - install autojump
 
 ```shell
-~~brew install autojump~~
+~~ brew install autojump ~~
 
 用下面方法自己安装靠谱 brew不知 autojump.sh装哪里去 设置.zshrc不生效
 git clone git://github.com/joelthelion/autojump.git
